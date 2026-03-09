@@ -1,0 +1,346 @@
+{
+  "apple_dus_characteristics": [
+    {
+      "s_no": 1,
+      "characteristic": "Tree: vigor",
+      "states": [
+        { "state": "weak", "note": 3 },
+        { "state": "medium", "note": 5 },
+        { "state": "strong", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 2,
+      "characteristic": "Tree: type",
+      "states": [
+        { "state": "columnar", "note": 1 },
+        { "state": "ramified", "note": 2 }
+      ]
+    },
+    {
+      "s_no": 3,
+      "characteristic": "Tree: habit",
+      "states": [
+        { "state": "upright", "note": 3 },
+        { "state": "spreading", "note": 5 },
+        { "state": "drooping", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 4,
+      "characteristic": "Bearing habit",
+      "states": [
+        { "state": "spurs only", "note": 3 },
+        { "state": "Mixed", "note": 5 },
+        { "state": "Terminal", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 5,
+      "characteristic": "Shoot: colour on one year old, on sunny side",
+      "states": [
+        { "state": "dark brown", "note": 1 },
+        { "state": "light brown", "note": 2 },
+        { "state": "medium brown", "note": 3 },
+        { "state": "reddish brown", "note": 4 }
+      ]
+    },
+    {
+      "s_no": 6,
+      "characteristic": "Leaf blade: orientation in relation to shoot",
+      "states": [
+        { "state": "upwards", "note": 3 },
+        { "state": "out wards", "note": 5 },
+        { "state": "downwards", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 7,
+      "characteristic": "Leaf blade: length (cm)",
+      "states": [
+        { "state": "short (<4.0)", "note": 3 },
+        { "state": "medium (4.0-7.0)", "note": 5 },
+        { "state": "broad (>7.0)", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 8,
+      "characteristic": "Leaf blade: width (cm)",
+      "states": [
+        { "state": "narrow (2-4.0)", "note": 3 },
+        { "state": "medium (4.0-6.0)", "note": 5 },
+        { "state": "broad (>6.0)", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 9,
+      "characteristic": "Leaf blade: ratio length /width",
+      "states": [
+        { "state": "small (0.5-1.0)", "note": 1 },
+        { "state": "medium (1.0-2.0)", "note": 3 },
+        { "state": "large (2.0-3.0)", "note": 5 },
+        { "state": "very large (>3.0)", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 10,
+      "characteristic": "Leaf blade: pubescence on lower side",
+      "states": [
+        { "state": "less/weak", "note": 1 },
+        { "state": "moderate", "note": 3 },
+        { "state": "high", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 11,
+      "characteristic": "Leaf blade: intensity of green color",
+      "states": [
+        { "state": "light green/light", "note": 1 },
+        { "state": "green/medium", "note": 2 },
+        { "state": "dark green/dark", "note": 3 }
+      ]
+    },
+    {
+      "s_no": 12,
+      "characteristic": "Leaf blade: incision of margin",
+      "states": [
+        { "state": "crenate", "note": 1 },
+        { "state": "bicrenate", "note": 2 },
+        { "state": "serrate type 1 (Upper half)", "note": 3 },
+        { "state": "serrate type 2", "note": 4 },
+        { "state": "biserrate", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 13,
+      "characteristic": "Leaf blade: size of stipules",
+      "states": [
+        { "state": "Absent", "note": 1 },
+        { "state": "very small", "note": 2 },
+        { "state": "small/ narrow", "note": 3 },
+        { "state": "medium", "note": 5 },
+        { "state": "broad/large", "note": 6 },
+        { "state": "large", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 14,
+      "characteristic": "Onset of flowering",
+      "states": [
+        { "state": "early", "note": 1 },
+        { "state": "mid", "note": 3 },
+        { "state": "late", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 15,
+      "characteristic": "Flower: arrangement of petals",
+      "states": [
+        { "state": "free", "note": 3 },
+        { "state": "intermediate", "note": 5 },
+        { "state": "over lapping", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 16,
+      "characteristic": "Flower: position of stigmas relative to anthers",
+      "states": [
+        { "state": "below", "note": 1 },
+        { "state": "same level", "note": 3 },
+        { "state": "above", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 17,
+      "characteristic": "Flower: predominant color at baloon stage",
+      "states": [
+        { "state": "white", "note": 1 },
+        { "state": "yellowish pink", "note": 2 },
+        { "state": "light pink", "note": 3 },
+        { "state": "dark pink", "note": 4 },
+        { "state": "red", "note": 5 },
+        { "state": "purple", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 18,
+      "characteristic": "Fruit let: Anthocyanin colouration",
+      "states": [
+        { "state": "weak", "note": 1 },
+        { "state": "medium", "note": 3 },
+        { "state": "strong", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 19,
+      "characteristic": "Fruit: weight (g)",
+      "states": [
+        { "state": "small(<60)", "note": 3 },
+        { "state": "medium (60-120)", "note": 5 },
+        { "state": "large(120-240)", "note": 7 },
+        { "state": "extra large (>240)", "note": 9 }
+      ]
+    },
+    {
+      "s_no": 20,
+      "characteristic": "Fruit: shape",
+      "states": [
+        { "state": "conical", "note": 1 },
+        { "state": "cylindrical", "note": 2 },
+        { "state": "cylindrical waisted", "note": 3 },
+        { "state": "ellipsoid", "note": 4 },
+        { "state": "globose", "note": 5 },
+        { "state": "obloid", "note": 6 },
+        { "state": "ovoid", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 21,
+      "characteristic": "Fruit: size of eye basin (mm)",
+      "states": [
+        { "state": "small (<1.5)", "note": 3 },
+        { "state": "medium (1.5-2.0)", "note": 5 },
+        { "state": "large(>2.0)", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 22,
+      "characteristic": "Fruit: firmness of flesh (psi)",
+      "states": [
+        { "state": "soft (<25)", "note": 3 },
+        { "state": "medium (25-30)", "note": 5 },
+        { "state": "firm (>30)", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 23,
+      "characteristic": "Fruit: length of stalk (cm)",
+      "states": [
+        { "state": "very short (<0.65)", "note": 1 },
+        { "state": "short (0.65-1.0)", "note": 2 },
+        { "state": "medium (1.0-1.9)", "note": 3 },
+        { "state": "long (1.9-2.35)", "note": 4 },
+        { "state": "very long (>2.25)", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 24,
+      "characteristic": "Fruit: depth of stalk cavity (cm)",
+      "states": [
+        { "state": "shallow (<1)", "note": 1 },
+        { "state": "medium (1.0-2.0)", "note": 3 },
+        { "state": "deep (>2.0)", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 25,
+      "characteristic": "Fruit: prominence of lobes at calyx end",
+      "states": [
+        { "state": "absent", "note": 1 },
+        { "state": "weak", "note": 3 },
+        { "state": "moderate", "note": 5 },
+        { "state": "strong", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 26,
+      "characteristic": "Fruit: bloom of skin",
+      "states": [
+        { "state": "weak", "note": 1 },
+        { "state": "moderate", "note": 3 },
+        { "state": "strong", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 27,
+      "characteristic": "Fruit: greasiness of skin",
+      "states": [
+        { "state": "absent or weak", "note": 1 },
+        { "state": "moderate", "note": 3 },
+        { "state": "strong", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 28,
+      "characteristic": "Fruit: over color",
+      "states": [
+        { "state": "very small", "note": 1 },
+        { "state": "small", "note": 3 },
+        { "state": "medium", "note": 5 },
+        { "state": "large", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 29,
+      "characteristic": "Fruit: pattern of over color",
+      "states": [
+        { "state": "only solid flush", "note": 1 },
+        { "state": "solid flush with weakly defined stripes", "note": 2 },
+        { "state": "solid flush with strongly defined stripes", "note": 3 },
+        { "state": "weakly defined flush with strongly defined stripes", "note": 4 },
+        { "state": "flushed and mottled", "note": 5 },
+        { "state": "flushed striped and mottled", "note": 6 }
+      ]
+    },
+    {
+      "s_no": 30,
+      "characteristic": "Fruit: area of russet around Stalk attachment",
+      "states": [
+        { "state": "small", "note": 3 },
+        { "state": "medium", "note": 5 },
+        { "state": "large", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 31,
+      "characteristic": "Fruit: area of russet on cheeks",
+      "states": [
+        { "state": "absent", "note": 1 },
+        { "state": "small", "note": 3 },
+        { "state": "medium", "note": 5 },
+        { "state": "large", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 32,
+      "characteristic": "Fruit: area of russet around eye basin",
+      "states": [
+        { "state": "absent", "note": 1 },
+        { "state": "small", "note": 3 },
+        { "state": "medium", "note": 5 },
+        { "state": "large", "note": 7 }
+      ]
+    },
+    {
+      "s_no": 33,
+      "characteristic": "Fruit: number of lenticels",
+      "states": [
+        { "state": "few", "note": 1 },
+        { "state": "medium", "note": 3 },
+        { "state": "many", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 34,
+      "characteristic": "Fruit: colour of flesh",
+      "states": [
+        { "state": "whitish", "note": 1 },
+        { "state": "creamy", "note": 2 },
+        { "state": "pinkish", "note": 3 },
+        { "state": "greenish", "note": 4 },
+        { "state": "yellowish", "note": 5 }
+      ]
+    },
+    {
+      "s_no": 35,
+      "characteristic": "Fruit maturity: days (DAFB)",
+      "states": [
+        { "state": "very early (<90)", "note": 1 },
+        { "state": "early (90-105)", "note": 3 },
+        { "state": "medium (105-130)", "note": 5 },
+        { "state": "late (130-170)", "note": 7 },
+        { "state": "very late >170", "note": 9 }
+      ]
+    }
+  ]
+}
